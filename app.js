@@ -12,6 +12,8 @@ const HEADERS = {
   'Permissions-Policy':                'geolocation=(), camera=(), microphone=()',
   'Cross-Origin-Resource-Policy':      'same-origin',
   'X-Permitted-Cross-Domain-Policies': 'none',
+  'Cross-Origin-Opener-Policy':        'same-origin',
+  'Cross-Origin-Embedder-Policy':      'require-corp',
 };
 
 const ROUTES = {
