@@ -9,6 +9,8 @@ const HEADERS = {
   'Strict-Transport-Security': 'max-age=31536000',
   'Content-Security-Policy':   "default-src 'none'",
   'Cache-Control':             'no-store',
+  'Referrer-Policy':           'no-referrer',
+  'Permissions-Policy':        'geolocation=(), camera=(), microphone=()',
 };
 
 const ROUTES = {
