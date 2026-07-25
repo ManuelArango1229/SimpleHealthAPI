@@ -2,15 +2,16 @@
 const http = require('node:http');
 
 const HEADERS = {
-  'Content-Type':              'application/json',
-  'X-Content-Type-Options':    'nosniff',
-  'X-Frame-Options':           'DENY',
-  'X-XSS-Protection':          '1; mode=block',
-  'Strict-Transport-Security': 'max-age=31536000',
-  'Content-Security-Policy':   "default-src 'none'",
-  'Cache-Control':             'no-store',
-  'Referrer-Policy':           'no-referrer',
-  'Permissions-Policy':        'geolocation=(), camera=(), microphone=()',
+  'Content-Type':                      'application/json',
+  'X-Content-Type-Options':            'nosniff',
+  'X-Frame-Options':                   'DENY',
+  'Strict-Transport-Security':         'max-age=31536000',
+  'Content-Security-Policy':           "default-src 'none'",
+  'Cache-Control':                     'no-store',
+  'Referrer-Policy':                   'no-referrer',
+  'Permissions-Policy':                'geolocation=(), camera=(), microphone=()',
+  'Cross-Origin-Resource-Policy':      'same-origin',
+  'X-Permitted-Cross-Domain-Policies': 'none',
 };
 
 const ROUTES = {
